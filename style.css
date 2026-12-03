@@ -132,3 +132,6 @@
 .project-overview.has-project-action{grid-template-columns:minmax(0,1.25fr) minmax(210px,.75fr);align-items:center}.has-project-action>.project-action{margin-top:0;display:flex;justify-content:center}.has-project-action .project-visit{text-align:center}@media(max-width:650px){.project-overview.has-project-action{grid-template-columns:1fr}.has-project-action>.project-action{justify-content:flex-start}}
 
 .project-visit{gap:12px}.project-external-arrow{display:inline-block;font-size:1.2em;line-height:1;font-weight:600}
+
+/* Align the project action with the shared content edge on all screen sizes. */
+.has-project-action>.project-action{justify-content:flex-end}@media(max-width:650px){.has-project-action>.project-action{justify-content:flex-end}}
