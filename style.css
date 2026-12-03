@@ -58,7 +58,7 @@
  .house{width:84%;max-width:1200px;margin-inline:auto}
 }
 @media(min-width:1025px) and (pointer:fine){
- #project-window{width:min(880px,75vw);height:min(80dvh,860px)}
+ #project-window{width:min(968px,82.5vw);height:min(88dvh,946px)}
  .window-body{padding:clamp(32px,3.5vw,52px)}
  .project-overview{gap:36px}
 }
